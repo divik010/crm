@@ -1,0 +1,27 @@
+# Gemstone Recommendation App
+
+A full-stack web application that recommends gemstones based on a user's birth details.
+
+## Features
+
+- Enter name, date of birth, time of birth, and place of birth
+- Generate an astrology-based birth chart
+- Get personalized gemstone recommendations
+- Responsive modern UI
+- MongoDB database integration
+
+## Tech Stack
+
+- Frontend: React + Vite
+- Backend: Node.js + Express
+- Database: MongoDB
+- Styling: CSS
+
+## Installation
+
+```bash
+git clone <repository-url>
+cd gemstone
+npm install
+cd client && npm install
+cd ../server && npm install
